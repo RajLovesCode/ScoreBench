@@ -58,4 +58,5 @@ python -m scorebench.counterpoint.generate --n 60 --seed "$SEED" --out heldout/c
 
 python -m scorebench.audit
 python -m scorebench.human build        # human-baseline packet uses the new v1 items
+python -m scorebench.human build --short   # 30-minute version for a class
 echo "All sets built and audited."

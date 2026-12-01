@@ -14,3 +14,5 @@ __pycache__/
 # held-out results: model replies can quote the secret items
 results/heldout__*
 results/raw/heldout__*
+# paper drafts stay local, never in the repo
+paper/
