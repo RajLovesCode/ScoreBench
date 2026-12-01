@@ -1,0 +1,8 @@
+# answer keys and held-out split: never push
+private/
+# your filled-in answers (raw model replies); remove this line if you want them public
+results/answers.csv
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
