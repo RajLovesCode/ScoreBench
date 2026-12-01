@@ -2,6 +2,8 @@
 private/
 # your filled-in answers (raw model replies); remove this line if you want them public
 results/answers.csv
+results/answers_hard.csv
+results/counterpoint_answers.csv
 __pycache__/
 *.pyc
 .venv/
