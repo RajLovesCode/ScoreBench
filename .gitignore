@@ -9,3 +9,8 @@ __pycache__/
 .venv/
 .DS_Store
 .cache/
+# API keys
+.env
+# held-out results: model replies can quote the secret items
+results/heldout__*
+results/raw/heldout__*
