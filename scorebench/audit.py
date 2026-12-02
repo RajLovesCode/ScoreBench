@@ -185,7 +185,7 @@ def audit(split):
 
 def main():
     names = sys.argv[1:] or sorted(p.parent.name for p in (ROOT / "private").glob("*/items.jsonl")
-                                   if not p.parent.name.startswith("counterpoint"))
+                                   if not p.parent.name.startswith(("counterpoint", "orchestration")))
     names += [] if sys.argv[1:] else sorted(f"heldout/{p.parent.name}" for p in (ROOT / "private" / "heldout").glob("rhythm_*/items.jsonl"))
     bad = 0
     for s in names:
