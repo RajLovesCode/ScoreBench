@@ -1,18 +1,13 @@
-# answer keys and held-out split: never push
 private/
-# your filled-in answers (raw model replies); remove this line if you want them public
-results/answers.csv
-results/answers_hard.csv
-results/counterpoint_answers.csv
+paper/
+.env
+.cache/
 __pycache__/
 *.pyc
 .venv/
 .DS_Store
-.cache/
-# API keys
-.env
-# held-out results: model replies can quote the secret items
+results/answers.csv
+results/answers_hard.csv
+results/counterpoint_answers.csv
 results/heldout__*
 results/raw/heldout__*
-# paper drafts stay local, never in the repo
-paper/
