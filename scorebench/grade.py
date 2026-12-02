@@ -29,7 +29,7 @@ def score(items_path, answers_path):
                              "decoy_n": 0, "decoy_fp": 0})
     misses = []
     for row in csv.DictReader(open(answers_path)):
-        if row["id"] not in items or not (row.get("raw") or "").strip():
+        if row["id"] not in items:          # empty replies count as unparsed
             continue
         it = items[row["id"]]
         truth = set(it["answer"]["wrong_bars"])

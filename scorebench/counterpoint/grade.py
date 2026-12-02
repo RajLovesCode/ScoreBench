@@ -44,7 +44,7 @@ def score(items_path, answers_path):
     stats = defaultdict(lambda: defaultdict(lambda: [0, 0]))
     unparsed, rule_hits, examples = Counter(), defaultdict(Counter), []
     for row in csv.DictReader(open(answers_path)):
-        if row["id"] not in items or not (row.get("raw") or "").strip():
+        if row["id"] not in items:          # empty replies count as unparsed
             continue
         it, model = items[row["id"]], row["model"]
         status, v = grade_one(it, row["raw"])
