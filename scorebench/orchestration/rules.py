@@ -8,7 +8,23 @@ import json, re
 from collections import Counter
 from fractions import Fraction
 
-from scorebench.counterpoint.rules import parse_note
+LETTER_PC = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
+_NOTE_RE = re.compile(r"^\s*([A-Ga-g])\s*(##|bb|#|b|♯|♭|x)?\s*(-?\d)\s*$")
+
+
+def parse_note(s):
+    """'C#4' -> MIDI number (C4 = 60), or None."""
+    m = _NOTE_RE.match(str(s))
+    if not m:
+        return None
+    letter, acc, octv = m.group(1).upper(), m.group(2) or "", int(m.group(3))
+    shift = {"": 0, "#": 1, "♯": 1, "##": 2, "x": 2, "b": -1, "♭": -1, "bb": -2}[acc]
+    return (octv + 1) * 12 + LETTER_PC[letter] + shift
+
+
+def plain_name(midi):
+    names = ["C", "C#", "D", "Eb", "E", "F", "F#", "G", "Ab", "A", "Bb", "B"]
+    return names[midi % 12] + str(midi // 12 - 1)
 
 VOICES = ["S", "A", "T", "B"]
 VOICE_NAMES = {"S": "soprano", "A": "alto", "T": "tenor", "B": "bass"}

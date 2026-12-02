@@ -6,9 +6,6 @@ __pycache__/
 *.pyc
 .venv/
 .DS_Store
-results/answers.csv
-results/answers_hard.csv
-results/counterpoint_answers.csv
-results/heldout__*
-results/raw/heldout__*
+results/*_answers.csv
+results/raw/
 results/listen/
