@@ -19,7 +19,8 @@ ROOT = Path(__file__).resolve().parents[2]
 M21 = {"Flute": instrument.Flute, "Oboe": instrument.Oboe, "Clarinet in Bb": instrument.Clarinet,
        "Bassoon": instrument.Bassoon, "Horn in F": instrument.Horn, "Violin I": instrument.Violin,
        "Violin II": instrument.Violin, "Viola": instrument.Viola, "Cello": instrument.Violoncello,
-       "Double Bass": instrument.Contrabass}
+       "Double Bass": instrument.Contrabass, "Trumpet in Bb 1": instrument.Trumpet,
+       "Trumpet in Bb 2": instrument.Trumpet, "Trombone": instrument.Trombone, "Tuba": instrument.Tuba}
 
 
 def build_part(label, bars, item, inst=None):
