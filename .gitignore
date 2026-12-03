@@ -9,3 +9,9 @@ __pycache__/
 results/*_answers.csv
 results/raw/
 results/listen/
+results/logs/
+results/*_report.md
+results/*_baselines.csv
+results/tables/
+results/figures/
+results/human/

@@ -4,6 +4,7 @@
     {"name": "gemma-4-31b", "provider": "openrouter", "model": "google/gemma-4-31b-it:free", "effort": "high", "max_tokens": 64000},
     {"name": "nemotron-3.5-super", "provider": "openrouter", "model": "nvidia/nemotron-3.5-super-vl:free", "effort": "high", "max_tokens": 64000, "enabled": false},
     {"name": "ernie-5.5-flash", "provider": "openrouter", "model": "baidu/ernie-5.5-flash-preview:free", "max_tokens": 64000, "enabled": false},
-    {"name": "mock", "provider": "mock", "model": "all-rests"}
+    {"name": "fable-5.2", "provider": "anthropic", "model": "claude-fable-5-2", "effort": "high", "max_tokens": 64000, "paid": true, "enabled": false},
+    {"name": "mock", "provider": "mock", "model": "all-rests", "max_tokens": 64000}
   ]
 }
