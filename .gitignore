@@ -16,3 +16,4 @@ results/tables/
 results/figures/
 results/human/
 results/*_grade.txt
+results/*_stdout.txt
